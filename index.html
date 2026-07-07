@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seema | Cybersecurity Portfolio & CV</title>
+    <meta name="description" content="Portfolio of Seema, an aspiring SOC Analyst and Blue Team enthusiast specializing in threat detection, log analysis, and incident response.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <!-- Hexagon Grid Overlay Background for SOC Dashboard Feel -->
+    <div class="cyber-grid-overlay"></div>
+    <div class="glow-point glow-1"></div>
+    <div class="glow-point glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <a href="#landing" class="logo-area" id="nav-logo">
+                <span class="logo-box">S</span>
+                <span class="logo-text">SEEMA</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#landing" class="nav-link active" data-section="landing"><i data-lucide="terminal"></i><span>Terminal</span></a>
+                <a href="#about" class="nav-link" data-section="about"><i data-lucide="user"></i><span>About</span></a>
+                <a href="#experience" class="nav-link" data-section="experience"><i data-lucide="briefcase"></i><span>Experience</span></a>
+                <a href="#education" class="nav-link" data-section="education"><i data-lucide="graduation-cap"></i><span>Education</span></a>
+                <a href="#projects" class="nav-link" data-section="projects"><i data-lucide="cpu"></i><span>Projects</span></a>
+                <a href="#skills" class="nav-link" data-section="skills"><i data-lucide="shield-check"></i><span>Skills</span></a>
+                <a href="#certifications" class="nav-link" data-section="certifications"><i data-lucide="award"></i><span>Certifications</span></a>
+                <a href="#achievements" class="nav-link" data-section="achievements"><i data-lucide="trophy"></i><span>Achievements</span></a>
+                <a href="#contact" class="nav-link" data-section="contact"><i data-lucide="mail"></i><span>Contact</span></a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="portfolio-container">
+
+        <!-- 1. LANDING PAGE -->
+        <section id="landing" class="portfolio-section active-section">
+            <div class="section-content landing-grid">
+                <div class="landing-text-area">
+                    <div class="cyber-badge"><span class="pulse-dot"></span> SYSTEM ONLINE // SOC_ANALYST.EXE</div>
+                    <h1 class="glitch-title" data-text="Seema">Seema</h1>
+                    
+                    <!-- Designations (Animated Loop via JS) -->
+                    <div class="designation-wrapper">
+                        <span class="designation-text" id="typewriter-designation"></span><span class="cursor">|</span>
+                    </div>
+
+                    <p class="intro-paragraph animate-in">
+                        I'm Seema, an aspiring SOC Analyst building a strong foundation in threat detection, log analysis, and incident response. Through hands-on internships and TryHackMe labs, I've developed practical skills in SIEM tools like Splunk, along with Wireshark, Snort, Nmap, and Burp Suite for network monitoring and vulnerability assessment. I bring a Blue Team mindset — investigating suspicious activity, triaging alerts, and documenting findings with precision. Currently pursuing my B.Tech in Cybersecurity, IoT & Blockchain, I'm sharpening my skills daily through real-world simulations and CTF-style challenges. My goal is to grow into a sharp, reliable SOC Analyst who protects systems and data with the same curiosity that got me started. Let's connect if you're looking for someone driven, detail-oriented, and ready to learn fast.
+                    </p>
+
+                    <div class="landing-ctas animate-in">
+                        <a href="#about" class="btn btn-primary btn-glow scroll-trigger">
+                            <span>Learn More About Me</span>
+                            <i data-lucide="arrow-down" class="btn-icon"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary scroll-trigger">
+                            <span>Get In Touch</span>
+                            <i data-lucide="send" class="btn-icon"></i>
+                        </a>
+                        <a href="resume/seema_SOC_resume.pdf" class="btn btn-outline" download>
+                            <span>Download CV</span>
+                            <i data-lucide="download" class="btn-icon"></i>
+                        </a>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="social-container animate-in">
+                        <a href="https://github.com/seema1955" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/seema-maurya-911941294" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:seemaa1955131@gmail.com" class="social-icon-btn" aria-label="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Terminal Panel Graphic -->
+                <div class="landing-visual animate-in">
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="t-btn close"></span>
+                                <span class="t-btn minimize"></span>
+                                <span class="t-btn expand"></span>
+                            </div>
+                            <div class="terminal-title">seema@blue-team-soc:~</div>
+                            <div class="terminal-badge"><i data-lucide="shield"></i> SECURE</div>
+                        </div>
+                        <div class="terminal-body font-mono">
+                            <p class="t-line"><span class="t-prompt">$</span> whoami</p>
+                            <p class="t-response text-cyan">Seema</p>
+                            <p class="t-line"><span class="t-prompt">$</span> cat objective.txt</p>
+                            <p class="t-response">Detecting threats, securing logs, defending systems, one packet at a time.</p>
+                            <p class="t-line"><span class="t-prompt">$</span> nmap -sV target_systems</p>
+                            <p class="t-response text-dim">Starting Nmap 7.92 ( https://nmap.org )</p>
+                            <p class="t-response text-dim">Nmap scan report for internal-network (10.0.8.0/24)</p>
+                            <p class="t-response text-green">PORT     STATE SERVICE VERSION</p>
+                            <p class="t-response text-green">80/tcp   open  http    Apache httpd 2.4.41</p>
+                            <p class="t-response text-green">443/tcp  open  ssl/http Apache httpd 2.4.41</p>
+                            <p class="t-response text-green">8000/tcp open  http    Splunkd daemon</p>
+                            <p class="t-line"><span class="t-prompt">$</span> splunk search "index=security | stats count by src_ip"</p>
+                            <p class="t-response text-cyan">Analyzing logs... alerts=0, warnings=0, system=secured</p>
+                            <div class="terminal-stats-grid">
+                                <div class="t-stat">
+                                    <div class="t-stat-label">LEVEL</div>
+                                    <div class="t-stat-val text-cyan">8</div>
+                                </div>
+                                <div class="t-stat">
+                                    <div class="t-stat-label">STATUS</div>
+                                    <div class="t-stat-val text-green">READY</div>
+                                </div>
+                                <div class="t-stat">
+                                    <div class="t-stat-label">STREAK</div>
+                                    <div class="t-stat-val text-cyan">7+ DAYS</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT ME PAGE -->
+        <section id="about" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// GET TO KNOW ME</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="photo-frame-container">
+                            <img src="images/image1.jpeg" alt="Seema - Aspiring SOC Analyst" class="profile-photo">
+                            <div class="photo-decor-1"></div>
+                            <div class="photo-decor-2"></div>
+                        </div>
+                        
+                        <div class="about-quick-links">
+                            <span class="quick-link-title">View My Work:</span>
+                            <div class="quick-links-buttons">
+                                <a href="#experience" class="btn btn-sm btn-outline scroll-trigger"><i data-lucide="briefcase"></i><span>Work Experience</span></a>
+                                <a href="#education" class="btn btn-sm btn-outline scroll-trigger"><i data-lucide="graduation-cap"></i><span>Education</span></a>
+                                <a href="#projects" class="btn btn-sm btn-outline scroll-trigger"><i data-lucide="cpu"></i><span>Projects</span></a>
+                                <a href="#skills" class="btn btn-sm btn-outline scroll-trigger"><i data-lucide="shield-check"></i><span>Skills</span></a>
+                                <a href="#certifications" class="btn btn-sm btn-outline scroll-trigger"><i data-lucide="award"></i><span>Certifications</span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text-area">
+                        <p class="about-bio">
+                            I'm an aspiring Security Operations Center (SOC) Analyst with hands-on experience in SIEM tools (Splunk), log analysis, vulnerability assessment, network monitoring, and threat detection. My internships at UpToSkills and CodSoft gave me practical exposure to real security workflows — from performing vulnerability scans with Nmap, Nikto, and Burp Suite, to monitoring live network traffic with Wireshark and Snort. I'm comfortable working across Windows, Ubuntu, and Kali Linux, and I use Python and Bash to build tools like custom packet sniffers.
+                        </p>
+                        <p class="about-bio-2">
+                            I'm currently pursuing my B.Tech in Computer Science with a specialization in Cybersecurity, IoT, and Blockchain at Baba Farid College of Engineering & Technology, graduating in 2027. Beyond coursework, I actively sharpen my skills through TryHackMe labs, where I've reached Level 8, and through cybersecurity simulations like the Deloitte Cyber Job Simulation on Forage. What sets me apart is my genuine curiosity for Blue Team operations — I enjoy digging into logs and packets to understand exactly what happened and why, and I'm committed to turning that curiosity into a long-term SOC career.
+                        </p>
+
+                        <!-- Mission & Vision Cards (3D Flip Animation) -->
+                        <div class="mv-container">
+                            <div class="flip-card card-mission">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="mv-icon-wrapper text-cyan">
+                                            <i data-lucide="target"></i>
+                                        </div>
+                                        <h3>Our Mission</h3>
+                                        <p class="mv-peek">Hover to reveal my cybersecurity core mission.</p>
+                                        <div class="flip-indicator"><i data-lucide="rotate-3d"></i></div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <h3>My Mission</h3>
+                                        <p>
+                                            To grow into a skilled SOC Analyst who protects organizations by detecting, analyzing, and responding to threats quickly and accurately.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flip-card card-vision">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">
+                                        <div class="mv-icon-wrapper text-cyan">
+                                            <i data-lucide="eye"></i>
+                                        </div>
+                                        <h3>Our Vision</h3>
+                                        <p class="mv-peek">Hover to reveal my cybersecurity long-term vision.</p>
+                                        <div class="flip-indicator"><i data-lucide="rotate-3d"></i></div>
+                                    </div>
+                                    <div class="flip-card-back">
+                                        <h3>My Vision</h3>
+                                        <p>
+                                            To build a career in Blue Team cybersecurity where continuous learning and sharp analytical thinking help keep systems and people safe.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. WORK EXPERIENCE PAGE -->
+        <section id="experience" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// PROFESSIONAL TRAJECTORY</span>
+                    <h2 class="section-title">Work Experience</h2>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Experience Card 1 -->
+                    <div class="experience-card exp-left" id="exp-1">
+                        <div class="exp-terminal-side">
+                            <div class="exp-terminal-header">
+                                <span class="t-dot close"></span>
+                                <span class="t-dot minimize"></span>
+                                <span class="t-dot expand"></span>
+                            </div>
+                            <div class="exp-terminal-title">uptoskills_intern.sh</div>
+                            <div class="exp-terminal-meta">FEB 2026</div>
+                        </div>
+                        <div class="exp-content-side">
+                            <div class="exp-header-info">
+                                <span class="exp-badge">Internship</span>
+                                <h3 class="exp-role">Cybersecurity Intern</h3>
+                                <div class="exp-company-details">
+                                    <span class="company-name"><i data-lucide="building-2"></i> UpToSkills</span>
+                                    <span class="company-loc"><i data-lucide="map-pin"></i> Remote</span>
+                                </div>
+                            </div>
+                            
+                            <div class="exp-bullets-container">
+                                <h4>Key Responsibilities:</h4>
+                                <ul class="exp-bullets">
+                                    <li>Performed vulnerability assessments using Nmap, Nikto, and Burp Suite</li>
+                                    <li>Conducted OSINT research to gather security-relevant intelligence</li>
+                                    <li>Documented security findings in structured reports</li>
+                                    <li>Analyzed application endpoints for common web vulnerabilities</li>
+                                </ul>
+                            </div>
+
+                            <div class="exp-achievements-container">
+                                <h4>Key Achievements:</h4>
+                                <ul class="exp-achievements">
+                                    <li><i data-lucide="shield-alert" class="achieve-bullet-icon text-cyan"></i> Identified XSS (Cross-Site Scripting) vulnerabilities in tested applications</li>
+                                    <li><i data-lucide="key-round" class="achieve-bullet-icon text-cyan"></i> Discovered exposed credential vulnerabilities during assessments</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Card 2 -->
+                    <div class="experience-card exp-right" id="exp-2">
+                        <div class="exp-terminal-side">
+                            <div class="exp-terminal-header">
+                                <span class="t-dot close"></span>
+                                <span class="t-dot minimize"></span>
+                                <span class="t-dot expand"></span>
+                            </div>
+                            <div class="exp-terminal-title">codsoft_intern.sh</div>
+                            <div class="exp-terminal-meta">VIRTUAL</div>
+                        </div>
+                        <div class="exp-content-side">
+                            <div class="exp-header-info">
+                                <span class="exp-badge">Virtual Internship</span>
+                                <h3 class="exp-role">Cybersecurity Virtual Intern</h3>
+                                <div class="exp-company-details">
+                                    <span class="company-name"><i data-lucide="building-2"></i> CodSoft</span>
+                                    <span class="company-loc"><i data-lucide="map-pin"></i> Remote</span>
+                                </div>
+                            </div>
+                            
+                            <div class="exp-bullets-container">
+                                <h4>Key Responsibilities:</h4>
+                                <ul class="exp-bullets">
+                                    <li>Monitored network traffic in real time using Wireshark</li>
+                                    <li>Used Snort to detect and analyze intrusion alerts</li>
+                                    <li>Investigated suspicious packet activity across the network</li>
+                                    <li>Documented traffic anomalies for further review</li>
+                                </ul>
+                            </div>
+
+                            <div class="exp-achievements-container">
+                                <h4>Key Achievements:</h4>
+                                <ul class="exp-achievements">
+                                    <li><i data-lucide="activity" class="achieve-bullet-icon text-cyan"></i> Successfully flagged and investigated multiple suspicious packet events</li>
+                                    <li><i data-lucide="binary" class="achieve-bullet-icon text-cyan"></i> Strengthened practical experience in live intrusion detection workflows</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. EDUCATION PAGE -->
+        <section id="education" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// ACADEMIC GROUNDING</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="education-container">
+                    <!-- Drop-down Main Academic Info Card -->
+                    <div class="education-card-academic" id="edu-card-1">
+                        <div class="edu-card-glow-border"></div>
+                        <div class="edu-card-content">
+                            <div class="edu-header">
+                                <div class="edu-cap-wrapper">
+                                    <i data-lucide="graduation-cap" class="edu-cap-icon text-cyan"></i>
+                                </div>
+                                <div>
+                                    <span class="edu-badge">Full-time B.Tech</span>
+                                    <h3 class="edu-degree">B.Tech in Computer Science Engineering</h3>
+                                    <p class="edu-specialization">Specialization in Cybersecurity, IoT & Blockchain</p>
+                                </div>
+                            </div>
+
+                            <div class="edu-meta-grid">
+                                <div class="edu-meta-item">
+                                    <i data-lucide="school"></i>
+                                    <div>
+                                        <span class="meta-lbl">INSTITUTION</span>
+                                        <span class="meta-val">Baba Farid College of Engineering & Technology</span>
+                                    </div>
+                                </div>
+                                <div class="edu-meta-item">
+                                    <i data-lucide="calendar"></i>
+                                    <div>
+                                        <span class="meta-lbl">DURATION</span>
+                                        <span class="meta-val">Expected 2027</span>
+                                    </div>
+                                </div>
+                                <div class="edu-meta-item">
+                                    <i data-lucide="award"></i>
+                                    <div>
+                                        <span class="meta-lbl">CGPA</span>
+                                        <span class="meta-val highlight-cgpa">7.5 / 10</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- SVG border trace overlay -->
+                        <svg class="card-border-svg" width="100%" height="100%">
+                            <rect class="svg-border-rect" x="0" y="0" width="100%" height="100%" fill="none" rx="12" />
+                        </svg>
+                    </div>
+
+                    <!-- Rise-up Specialization & Highlights Card -->
+                    <div class="education-card-highlights" id="edu-card-2">
+                        <div class="edu-card-content">
+                            <h3>Key Highlights & Focus</h3>
+                            
+                            <div class="highlights-grid">
+                                <div class="hl-item">
+                                    <div class="hl-dot"></div>
+                                    <div class="hl-text">
+                                        <strong>Specialized Core Syllabus:</strong> Intensive focus on Network Cryptography, Secure IoT architectures, and Blockchain ledger technologies.
+                                    </div>
+                                </div>
+                                <div class="hl-item">
+                                    <div class="hl-dot"></div>
+                                    <div class="hl-text">
+                                        <strong>System Security:</strong> Practical foundation in systems networking administration, secure software configuration lifecycle, and virtualization lab operations.
+                                    </div>
+                                </div>
+                                <div class="hl-item">
+                                    <div class="hl-dot"></div>
+                                    <div class="hl-text">
+                                        <strong>Scripting & Automations:</strong> Developing automation libraries using Python, bash command orchestrations, and configuring automated terminal scripts on Linux systems.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJECTS PAGE -->
+        <section id="projects" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// PROTOTYPES & LABS</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card" id="proj-1">
+                        <div class="proj-left-panel">
+                            <div class="proj-index font-mono">01</div>
+                            <div class="proj-badge">Personal Project</div>
+                            <h3 class="proj-title">Network Packet Sniffer</h3>
+                            <div class="proj-glow-effect"></div>
+                        </div>
+                        <div class="proj-right-content">
+                            <p class="proj-desc">
+                                Built a Python-based packet sniffer using raw sockets to capture and analyze live TCP/IP network traffic, helping visualize how data moves across a network.
+                            </p>
+                            
+                            <div class="proj-outcomes">
+                                <h4>Key Outcomes:</h4>
+                                <div class="outcome-grid">
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">1</span>
+                                        <p>Captured and parsed raw network packets in real time</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">2</span>
+                                        <p>Provided insight into TCP/IP protocol behavior</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">3</span>
+                                        <p>Strengthened understanding of low-level networking concepts</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="proj-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Raw Sockets</span>
+                                <span class="tech-tag">TCP/IP</span>
+                                <span class="tech-tag">Network Protocol</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card" id="proj-2">
+                        <div class="proj-left-panel">
+                            <div class="proj-index font-mono">02</div>
+                            <div class="proj-badge">Personal Project</div>
+                            <h3 class="proj-title">Image Detection using Vision-Language Models</h3>
+                            <div class="proj-glow-effect"></div>
+                        </div>
+                        <div class="proj-right-content">
+                            <p class="proj-desc">
+                                Developed an AI-based image recognition application leveraging vision-language models to identify and describe visual content.
+                            </p>
+                            
+                            <div class="proj-outcomes">
+                                <h4>Key Outcomes:</h4>
+                                <div class="outcome-grid">
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">1</span>
+                                        <p>Built an end-to-end AI image recognition pipeline</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">2</span>
+                                        <p>Applied vision-language model concepts to a practical use case</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">3</span>
+                                        <p>Gained hands-on experience integrating AI models into applications</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="proj-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Vision-Language Models</span>
+                                <span class="tech-tag">AI/ML</span>
+                                <span class="tech-tag">Computer Vision</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card" id="proj-3">
+                        <div class="proj-left-panel">
+                            <div class="proj-index font-mono">03</div>
+                            <div class="proj-badge">Personal Project</div>
+                            <h3 class="proj-title">Bus Entry Management System</h3>
+                            <div class="proj-glow-effect"></div>
+                        </div>
+                        <div class="proj-right-content">
+                            <p class="proj-desc">
+                                Built a real-time vehicle monitoring system to track and manage bus entries efficiently.
+                            </p>
+                            
+                            <div class="proj-outcomes">
+                                <h4>Key Outcomes:</h4>
+                                <div class="outcome-grid">
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">1</span>
+                                        <p>Enabled real-time tracking of vehicle entries</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">2</span>
+                                        <p>Improved monitoring efficiency over manual tracking</p>
+                                    </div>
+                                    <div class="outcome-box">
+                                        <span class="outcome-num">3</span>
+                                        <p>Applied practical system-design and monitoring logic</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="proj-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Real-time Monitoring</span>
+                                <span class="tech-tag">System Logic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SKILLS PAGE -->
+        <section id="skills" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// TECHNICAL ARMAMENT</span>
+                    <h2 class="section-title">Skills & Capabilities</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skills-category-card" id="skill-cat-1">
+                        <div class="skill-card-overlay"></div>
+                        <div class="skill-card-header">
+                            <div class="skill-icon-outer"><i data-lucide="monitor" class="skill-icon"></i></div>
+                            <div>
+                                <h3>SIEM & Monitoring</h3>
+                                <span class="skill-avg font-mono text-cyan">90%</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Splunk</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Security Monitoring</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Log Analysis</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Alert Triage</span><span class="skill-pct font-mono" data-target="82">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="82"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="skills-category-card" id="skill-cat-2">
+                        <div class="skill-card-overlay"></div>
+                        <div class="skill-card-header">
+                            <div class="skill-icon-outer"><i data-lucide="wrench" class="skill-icon"></i></div>
+                            <div>
+                                <h3>Security Tools</h3>
+                                <span class="skill-avg font-mono text-cyan">85%</span>
+                            </div>
+                        </div>
+                        <div class="skills-list scrollable-skills">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Wireshark</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Snort</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Nmap</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Burp Suite</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Nikto</span><span class="skill-pct font-mono" data-target="80">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Hydra</span><span class="skill-pct font-mono" data-target="75">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Aircrack-ng</span><span class="skill-pct font-mono" data-target="75">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">TheHarvester</span><span class="skill-pct font-mono" data-target="78">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="78"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">WhatWeb</span><span class="skill-pct font-mono" data-target="75">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="skills-category-card" id="skill-cat-3">
+                        <div class="skill-card-overlay"></div>
+                        <div class="skill-card-header">
+                            <div class="skill-icon-outer"><i data-lucide="network" class="skill-icon"></i></div>
+                            <div>
+                                <h3>Networking</h3>
+                                <span class="skill-avg font-mono text-cyan">85%</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">TCP/IP</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">OSI Model</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">DNS</span><span class="skill-pct font-mono" data-target="82">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="82"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">HTTP/HTTPS</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Packet Analysis</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="skills-category-card" id="skill-cat-4">
+                        <div class="skill-card-overlay"></div>
+                        <div class="skill-card-header">
+                            <div class="skill-icon-outer"><i data-lucide="code" class="skill-icon"></i></div>
+                            <div>
+                                <h3>Programming</h3>
+                                <span class="skill-avg font-mono text-cyan">80%</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Python</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Bash</span><span class="skill-pct font-mono" data-target="80">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">HTML</span><span class="skill-pct font-mono" data-target="75">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">CSS</span><span class="skill-pct font-mono" data-target="75">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 5 -->
+                    <div class="skills-category-card" id="skill-cat-5">
+                        <div class="skill-card-overlay"></div>
+                        <div class="skill-card-header">
+                            <div class="skill-icon-outer"><i data-lucide="terminal" class="skill-icon"></i></div>
+                            <div>
+                                <h3>Operating Systems</h3>
+                                <span class="skill-avg font-mono text-cyan">85%</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Windows</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Ubuntu</span><span class="skill-pct font-mono" data-target="85">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span class="skill-name">Kali Linux</span><span class="skill-pct font-mono" data-target="88">0%</span></div>
+                                <div class="skill-bar-bg"><div class="skill-bar" style="width: 0%;" data-pct="88"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CERTIFICATIONS PAGE -->
+        <section id="certifications" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// PROOFS OF EXPERTISE</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+
+                <!-- Certification Filters -->
+                <div class="cert-filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Certificates</button>
+                    <button class="filter-btn" data-filter="core">Core Resume</button>
+                    <button class="filter-btn" data-filter="simulations">Simulations & Internships</button>
+                    <button class="filter-btn" data-filter="ctfs">CTFs & Leagues</button>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Certificate 1: TryHackMe Pre Security -->
+                    <div class="cert-card" data-category="core ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/THM-BOOYDV22EK.png" alt="TryHackMe – Pre Security" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/THM-BOOYDV22EK.png" data-pdf="certificates/THM-BOOYDV22EK.pdf" data-title="TryHackMe – Pre Security"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">TryHackMe</span>
+                            <h3 class="cert-title">Pre Security</h3>
+                            <span class="cert-date">July 2026</span>
+                            <a href="certificates/THM-BOOYDV22EK.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2: Deloitte Cyber Job Simulation -->
+                    <div class="cert-card" data-category="core simulations">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/delotit cetificate.png" alt="Deloitte Cyber Job Simulation" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/delotit cetificate.png" data-pdf="certificates/delotit cetificate.pdf" data-title="Deloitte Cyber Job Simulation"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">Forage / Deloitte</span>
+                            <h3 class="cert-title">Deloitte Cyber Job Simulation</h3>
+                            <span class="cert-date">October 2025</span>
+                            <a href="certificates/delotit cetificate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3: Security Operations - Cybrary -->
+                    <div class="cert-card" data-category="core">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container flex-center font-mono">
+                            <div class="cert-placeholder">
+                                <i data-lucide="shield-check" class="placeholder-icon text-cyan"></i>
+                                <span>CYBRARY CERTIFIED</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">Cybrary</span>
+                            <h3 class="cert-title">Security Operations</h3>
+                            <span class="cert-date">Completed</span>
+                            <span class="cert-pdf-link disabled"><i data-lucide="ban"></i><span>PDF Not Uploaded</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4: Python Programming - Appsquads -->
+                    <div class="cert-card" data-category="core">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container flex-center font-mono">
+                            <div class="cert-placeholder">
+                                <i data-lucide="code" class="placeholder-icon text-cyan"></i>
+                                <span>APPSQUADS CERTIFIED</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">Appsquads</span>
+                            <h3 class="cert-title">Python Programming</h3>
+                            <span class="cert-date">Completed</span>
+                            <span class="cert-pdf-link disabled"><i data-lucide="ban"></i><span>PDF Not Uploaded</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5: UpToSkills Internship -->
+                    <div class="cert-card" data-category="simulations">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/Internship_Certificate_Seema.png" alt="UpToSkills Internship Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/Internship_Certificate_Seema.png" data-pdf="certificates/Internship_Certificate_Seema.pdf" data-title="UpToSkills Internship Certificate"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">UpToSkills</span>
+                            <h3 class="cert-title">Cybersecurity Internship</h3>
+                            <span class="cert-date">Feb 2026</span>
+                            <a href="certificates/Internship_Certificate_Seema.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6: Red vs Blue Cyber Defense League -->
+                    <div class="cert-card" data-category="ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/league certificate  uptoskills.png" alt="Red vs Blue: Cyber Defense League" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/league certificate  uptoskills.png" data-pdf="certificates/league certificate  uptoskills.pdf" data-title="Red vs Blue: Cyber Defense League"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">UpToSkills League</span>
+                            <h3 class="cert-title">Red vs Blue: Cyber Defense</h3>
+                            <span class="cert-date">January 18, 2026</span>
+                            <a href="certificates/league certificate  uptoskills.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 7: Tata Cybersecurity Analyst Forage -->
+                    <div class="cert-card" data-category="simulations">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/tata cyber job su=imulation certificate.png" alt="Tata Cybersecurity Analyst Job Simulation" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/tata cyber job su=imulation certificate.png" data-pdf="certificates/tata cyber job su=imulation certificate.pdf" data-title="Tata Cybersecurity Analyst Job Simulation"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">Forage / Tata</span>
+                            <h3 class="cert-title">Tata Cybersecurity Analyst</h3>
+                            <span class="cert-date">April 18, 2026</span>
+                            <a href="certificates/tata cyber job su=imulation certificate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 8: AI Tools Workshop be10x -->
+                    <div class="cert-card" data-category="simulations">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/ai certificate.png" alt="AI Tools Workshop Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/ai certificate.png" data-pdf="certificates/ai certificate.pdf" data-title="AI Tools Workshop"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">be10x</span>
+                            <h3 class="cert-title">AI Tools Workshop</h3>
+                            <span class="cert-date">June 28, 2026</span>
+                            <a href="certificates/ai certificate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 9: EY Techathon 6.0 -->
+                    <div class="cert-card" data-category="ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/unstop EY.png" alt="EY Techathon 6.0 Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/unstop EY.png" data-pdf="certificates/unstop EY.pdf" data-title="EY Techathon 6.0"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">EY / Unstop</span>
+                            <h3 class="cert-title">EY Techathon 6.0</h3>
+                            <span class="cert-date">2026</span>
+                            <a href="certificates/unstop EY.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 10: UNI6 CTF 1.0 -->
+                    <div class="cert-card" data-category="ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/ctf certificate.png" alt="UNI6 CTF 1.0 Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/ctf certificate.png" data-pdf="certificates/ctf certificate.pdf" data-title="UNI6 CTF 1.0"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">UNI6 CTF</span>
+                            <h3 class="cert-title">UNI6 CTF 1.0</h3>
+                            <span class="cert-date">2026</span>
+                            <a href="certificates/ctf certificate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 11: IIT Jodhpur CTF -->
+                    <div class="cert-card" data-category="ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/ctf iit jodpur cetifate.png" alt="IIT Jodhpur CTF Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/ctf iit jodpur cetifate.png" data-pdf="certificates/ctf iit jodpur cetifate.pdf" data-title="IIT Jodhpur CTF"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">IIT Jodhpur</span>
+                            <h3 class="cert-title">IIT Jodhpur CTF</h3>
+                            <span class="cert-date">Offline Round</span>
+                            <a href="certificates/ctf iit jodpur cetifate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 12: IIT Madras ISEA ISAP CTF -->
+                    <div class="cert-card" data-category="ctfs">
+                        <div class="cert-glow-line"></div>
+                        <div class="cert-image-container">
+                            <img src="certificates/images/ustap cystar ctf  certificate.png" alt="IIT Madras ISEA ISAP CTF Certificate" class="cert-img">
+                            <div class="cert-overlay">
+                                <button class="btn-cert-view" data-img="certificates/images/ustap cystar ctf  certificate.png" data-pdf="certificates/ustap cystar ctf  certificate.pdf" data-title="IIT Madras ISEA ISAP CTF"><i data-lucide="maximize-2"></i><span>Inspect Certificate</span></button>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-provider">IIT Madras / ISEA</span>
+                            <h3 class="cert-title">ISEA ISAP CTF</h3>
+                            <span class="cert-date">2026</span>
+                            <a href="certificates/ustap cystar ctf  certificate.pdf" target="_blank" class="cert-pdf-link"><i data-lucide="file-text"></i><span>View Original PDF</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. ACHIEVEMENTS PAGE -->
+        <section id="achievements" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// OPERATIONAL MILESTONES</span>
+                    <h2 class="section-title">Achievements & Recognition</h2>
+                    <p class="section-subtext">Milestones from my journey into cybersecurity and Blue Team operations</p>
+                </div>
+
+                <!-- Stats Counter Row -->
+                <div class="stats-counter-row font-mono">
+                    <div class="stat-counter-box">
+                        <span class="stat-count-number text-cyan" data-target="12">0</span><span class="stat-count-plus text-cyan">+</span>
+                        <p class="stat-count-lbl">Certifications</p>
+                    </div>
+                    <div class="stat-counter-box">
+                        <span class="stat-count-number text-cyan" data-target="3">0</span>
+                        <p class="stat-count-lbl">Projects Completed</p>
+                    </div>
+                    <div class="stat-counter-box">
+                        <span class="stat-count-number text-cyan" data-target="2">0</span>
+                        <p class="stat-count-lbl">Major Achievements</p>
+                    </div>
+                </div>
+
+                <!-- Achievements Cards Grid -->
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card" id="ach-1">
+                        <div class="ach-badge-pill">
+                            <div class="ach-icon-glow">
+                                <i data-lucide="award" class="ach-gold-icon"></i>
+                            </div>
+                            <span class="ach-pill-text">Professional</span>
+                        </div>
+                        <div class="ach-img-container">
+                            <img src="images/achivement.png" alt="TryHackMe Level 8" class="ach-img">
+                            <div class="ach-img-overlay"></div>
+                        </div>
+                        <div class="ach-text-content">
+                            <div class="ach-header">
+                                <span class="ach-year font-mono">2026</span>
+                                <h3 class="ach-card-title">TryHackMe Level 8</h3>
+                                <span class="ach-inst"><i data-lucide="globe"></i> TryHackMe</span>
+                            </div>
+                            <p class="ach-desc">
+                                Reached Level 8 on TryHackMe through consistent practice in security labs covering networking, Linux, and offensive/defensive security fundamentals.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card" id="ach-2">
+                        <div class="ach-badge-pill">
+                            <div class="ach-icon-glow">
+                                <i data-lucide="shield-check" class="ach-gold-icon"></i>
+                            </div>
+                            <span class="ach-pill-text">Professional</span>
+                        </div>
+                        <div class="ach-img-container">
+                            <img src="certificates/images/Internship_Certificate_Seema.png" alt="Vulnerability Reporting Certificate" class="ach-img">
+                            <div class="ach-img-overlay"></div>
+                        </div>
+                        <div class="ach-text-content">
+                            <div class="ach-header">
+                                <span class="ach-year font-mono">2026</span>
+                                <h3 class="ach-card-title">Web Vulnerability Reporting</h3>
+                                <span class="ach-inst"><i data-lucide="building-2"></i> UpToSkills Internship</span>
+                            </div>
+                            <p class="ach-desc">
+                                Identified and reported real web application vulnerabilities, including XSS and exposed credentials, during internship security assessments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CONTACT PAGE -->
+        <section id="contact" class="portfolio-section">
+            <div class="section-content">
+                <div class="section-header-wrapper">
+                    <span class="section-subtitle">// SYSTEM CONNECTION</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Column 1: Contact Form -->
+                    <div class="contact-form-container" id="contact-form-side">
+                        <h3>Send Me a Message</h3>
+                        <form id="portfolio-contact-form" class="cyber-form">
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" " class="form-input">
+                                <label for="form-name" class="floating-label">Full Name</label>
+                                <span class="focus-border-line"></span>
+                            </div>
+                            <!-- Email -->
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" " class="form-input">
+                                <label for="form-email" class="floating-label">Email Address</label>
+                                <span class="focus-border-line"></span>
+                            </div>
+                            <!-- Subject -->
+                            <div class="form-group">
+                                <input type="text" id="form-subject" required placeholder=" " class="form-input">
+                                <label for="form-subject" class="floating-label">Subject</label>
+                                <span class="focus-border-line"></span>
+                            </div>
+                            <!-- Message -->
+                            <div class="form-group">
+                                <textarea id="form-message" required placeholder=" " class="form-input form-textarea" rows="6"></textarea>
+                                <label for="form-message" class="floating-label">Message</label>
+                                <span class="focus-border-line"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-glow btn-shimmer btn-submit-form" id="btn-submit">
+                                <span>Send Message</span>
+                                <i data-lucide="send" class="btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Column 2: Contact Info -->
+                    <div class="contact-info-container" id="contact-info-side">
+                        <h3>Contact Information</h3>
+                        <p class="contact-info-desc">
+                            Feel free to reach out to discuss cybersecurity opportunities, collaborations, or simply to connect.
+                        </p>
+
+                        <div class="contact-rows-list">
+                            <a href="mailto:seemaa1955131@gmail.com" class="contact-info-row">
+                                <div class="row-icon-outer"><i data-lucide="mail"></i></div>
+                                <div class="row-details">
+                                    <span class="row-label">EMAIL</span>
+                                    <span class="row-val">seemaa1955131@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+919463086963" class="contact-info-row">
+                                <div class="row-icon-outer"><i data-lucide="phone"></i></div>
+                                <div class="row-details">
+                                    <span class="row-label">PHONE</span>
+                                    <span class="row-val">+91 94630 86963</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-info-row no-link">
+                                <div class="row-icon-outer"><i data-lucide="map-pin"></i></div>
+                                <div class="row-details">
+                                    <span class="row-label">LOCATION</span>
+                                    <span class="row-val">Bathinda, Punjab, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-section">
+                            <h4>Connect on Social Platforms:</h4>
+                            <div class="contact-social-icons">
+                                <a href="https://linkedin.com/in/seema-maurya-911941294" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+                                    <i data-lucide="linkedin"></i>
+                                </a>
+                                <a href="https://github.com/seema1955" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="cyber-footer">
+        <div class="footer-container">
+            <div class="footer-branding">
+                <span class="footer-logo">S</span>
+                <span class="footer-name">Seema</span>
+                <p class="footer-tagline">Defending systems, one log at a time.</p>
+            </div>
+            
+            <div class="footer-middle">
+                <div class="footer-socials">
+                    <a href="https://github.com/seema1955" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://linkedin.com/in/seema-maurya-911941294" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="mailto:seemaa1955131@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Seema. All Rights Reserved. Built with custom Blue Team specifications.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Certificates -->
+    <div id="cert-lightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content-card">
+            <h2 id="lightbox-title">Certificate Inspection</h2>
+            <div class="lightbox-img-wrapper">
+                <img id="lightbox-img" src="" alt="Certificate View">
+            </div>
+            <div class="lightbox-actions">
+                <a id="lightbox-download" href="" download class="btn btn-primary"><i data-lucide="download"></i><span>Download Original PDF</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Application JS -->
+    <script src="script.js"></script>
+</body>
+</html>
